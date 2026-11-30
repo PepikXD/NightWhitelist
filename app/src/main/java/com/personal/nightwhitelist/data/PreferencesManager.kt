@@ -201,9 +201,12 @@ class PreferencesManager private constructor(context: Context) {
             buildList(array.length()) {
                 for (index in 0 until array.length()) {
                     val obj = array.optJSONObject(index) ?: continue
-                    val id = obj.optString(JSON_ID).ifBlank { continue }
+                    val id = obj.optString(JSON_ID)
                     val name = obj.optString(JSON_NAME)
-                    val phoneNumber = obj.optString(JSON_NUMBER).ifBlank { continue }
+                    val phoneNumber = obj.optString(JSON_NUMBER)
+                    if (id.isBlank() || phoneNumber.isBlank()) {
+                        continue
+                    }
                     add(WhitelistedContact(id = id, name = name, phoneNumber = phoneNumber))
                 }
             }
