@@ -15,6 +15,7 @@ jobs:
   build-apk:
     name: Test & Build Signed APK
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
@@ -45,7 +46,7 @@ jobs:
           KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
         run: |
           chmod +x ./gradlew
-          ./gradlew testDebugUnitTest assembleRelease --stacktrace
+          ./gradlew testDebugUnitTest assembleRelease --no-daemon --console=plain --stacktrace
           cp app/build/outputs/apk/release/app-release.apk NightWhitelist.apk
           sha256sum NightWhitelist.apk > NightWhitelist.apk.sha256
 
