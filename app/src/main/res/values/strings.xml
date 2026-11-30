@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NightWhitelist</string>
+    <string name="notification_channel_name">Whitelisted Call Ringer</string>
+    <string name="notification_channel_description">Plays an alarm-stream ringtone fallback when a whitelisted contact calls during night hours.</string>
+    <string name="notification_title">Whitelisted Call Ringing</string>
+    <string name="notification_action_stop">Silence &amp; Restore</string>
+</resources>

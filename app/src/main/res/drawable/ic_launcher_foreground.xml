@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crescent moon -->
+    <path
+        android:fillColor="#A5B4FC"
+        android:pathData="M48.5,31.5C39.2,34.4 33,43.2 33,53.3C33,65.8 43.2,76 55.7,76C63.8,76 70.9,71.7 74.9,65.2C63.6,66.2 53.6,57.4 53.6,45.8C53.6,40.3 55.8,35.3 59.3,31.7C55.9,30.5 52.1,30.4 48.5,31.5Z" />
+    <!-- Sound waves representing whitelisted ringer -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M62,43C65.5,45.5 67.5,49.3 67.5,53.5C67.5,57.7 65.5,61.5 62,64"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FBBF24"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69,38C74.2,41.8 77.2,47.4 77.2,53.5C77.2,59.6 74.2,65.2 69,69"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FBBF24"
+        android:strokeLineCap="round" />
+</vector>
